@@ -2,9 +2,9 @@
 
 ¡Hola! Bienvenido/a a mi perfil.
 
-Si llegaste hasta aquí, probablemente compartamos cierto interés por el mundo de los datos y la tecnología. Si todavía no visitaste mi [perfil de LinkedIn](https://www.linkedin.com/in/iancristianyane/), te invito a hacerlo. Allí encontrarás más información sobre mi trayectoria, experiencia profesional e intereses, más allá de los aspectos puramente técnicos.
+Si llegaste hasta aquí, probablemente compartamos cierto interés por el mundo de los datos y la tecnología. Si todavía no visitaste mi [perfil de LinkedIn](https://www.linkedin.com/in/iancristianyane/), te invito a hacerlo. Allí encontrarás, más allá de mi perfil técnico, información sobre mi trayectoria profesional, mis intereses y las soluciones que puedo aportar como **Data Scientist**/**Científico de datos** en ámbitos como los negocios, la investigación académica y la docencia.
 
-A continuación, encontrarás las principales tecnologías y herramientas con las que trabajo, organizadas según las distintas áreas y etapas que forman parte de mi actividad como **Data Scientist**, junto con otras complementarias que contribuyen a mi trabajo. Te invito a que las puedas ver:
+A continuación, encontrarás las principales tecnologías y herramientas con las que trabajo, organizadas según las distintas áreas y etapas que forman parte de mi actividad como **Data Scientist**/**Científico de datos**, junto con otras herramientas complementarias que contribuyen a mi trabajo. ¡Te invito a que las revises!:
 
 ### Data Science Core
 
@@ -41,7 +41,7 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
 | **Big Data y procesamiento distribuido** | - | ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) | - |
 | **Streaming y mensajería** | ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white) | - | - |
 
-Estas herramientas y tecnologías forman parte de los seis proyectos más recientes en los que he trabajado, que encontrarás fijados a continuación en mi perfil de GitHub. ¡Te invito a explorarlos! Y, si te interesa conocer más sobre mi trabajo o intercambiar ideas, puedes contactarme a través de cualquiera de las redes sociales que encontrarás debajo de mi foto de perfil.
+Estas herramientas y tecnologías forman parte de los seis proyectos más recientes en los que he trabajado, que encontrarás fijados a continuación en mi perfil de GitHub. ¡Te invito a explorarlos! Y, si te interesa conocer más sobre mi trabajo o intercambiar ideas, puedes contactarme a través de cualquiera de las medios que encontrarás debajo de mi foto de perfil en esta misma plataforma.
 
 <!-- ![pixel separador](https://bitly.ws/UU24)  -->
 
