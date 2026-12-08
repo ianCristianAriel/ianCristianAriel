@@ -1,5 +1,11 @@
 <!--![portada](./banner_personal.png) -->
 
+¡Hola! Bienvenido/a a mi perfil.
+
+Si llegaste hasta aquí, probablemente compartamos cierto interés por el mundo de los datos y la tecnología. Si todavía no visitaste mi [perfil de LinkedIn](https://www.linkedin.com/in/iancristianyane/), te invito a hacerlo. Allí encontrarás más información sobre mi trayectoria, experiencia profesional e intereses, más allá de los aspectos puramente técnicos.
+
+A continuación, encontrarás las principales tecnologías y herramientas con las que trabajo, organizadas según las distintas áreas y etapas que forman parte de mi actividad como **Data Scientist**, junto con otras complementarias que contribuyen a mi trabajo. Te invito a que las puedas ver:
+
 ### Data Science Core
 
 | Categoría | 🟡 En desarrollo | 🔵 Fundamentos | 🟢 Buen dominio |
@@ -34,6 +40,8 @@
 | **Orquestación de workflows** | ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white) | ![Prefect](https://img.shields.io/badge/Prefect-024DFD?style=for-the-badge&logo=prefect&logoColor=white) | - |
 | **Big Data y procesamiento distribuido** | - | ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) | - |
 | **Streaming y mensajería** | ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white) | - | - |
+
+Estas herramientas y tecnologías forman parte de los seis proyectos más recientes en los que he trabajado, que encontrarás fijados a continuación en mi perfil de GitHub. ¡Te invito a explorarlos! Y, si te interesa conocer más sobre mi trabajo o intercambiar ideas, puedes contactarme a través de cualquiera de las redes sociales que encontrarás debajo de mi foto de perfil.
 
 <!-- ![pixel separador](https://bitly.ws/UU24)  -->
 
