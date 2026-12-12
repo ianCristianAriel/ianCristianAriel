@@ -53,6 +53,15 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
 | **Big Data y procesamiento distribuido** | - | ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) | - |
 | **Streaming y mensajería** | ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white) | - | - |
 
+### Transversal AI-Augmented Coding
+
+| Categoría | 🟡 En desarrollo | 🔵 Fundamentos | 🟢 Buen dominio |
+|:---|:---|:---|:---|
+| **Asistentes de programación** | - | - | - |
+| **IDE y editores con IA** | - | - | - |
+| **Agentes de desarrollo autónomo** | - | - | - |
+| **Generación y revisión de código** | - | - | - |
+
 ---
 
 Estas herramientas y tecnologías forman parte de los seis proyectos más recientes en los que he trabajado, que encontrarás fijados a continuación en mi perfil de GitHub. ¡Te invito a explorarlos! Y, si te interesa conocer más sobre mi trabajo o intercambiar ideas, puedes contactarme a través de cualquiera de las medios que encontrarás debajo de mi foto de perfil en esta misma plataforma.
