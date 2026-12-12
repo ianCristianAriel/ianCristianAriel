@@ -6,6 +6,8 @@ Si llegaste hasta aquí, probablemente compartamos cierto interés por el mundo 
 
 A continuación, encontrarás las principales tecnologías y herramientas con las que trabajo, organizadas según las distintas áreas y etapas que forman parte de mi actividad como **Data Scientist**/**Científico de datos**, junto con otras herramientas complementarias que contribuyen a mi trabajo. ¡Te invito a que las revises!:
 
+---
+
 ### Data Science Core
 
 | Categoría | 🟡 En desarrollo | 🔵 Fundamentos | 🟢 Buen dominio |
@@ -33,6 +35,16 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
 | **Contenedores** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) | - | - |
 | **Cloud Computing** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) | - | - |
 
+### Artificial Intelligence Engineering
+
+| Categoría | 🟡 En desarrollo | 🔵 Fundamentos | 🟢 Buen dominio |
+|:---|:---|:---|:---|
+| **APIS de LLM's** | - | - | - |
+| **Workflows y agentes inteligentes** | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) | - | - |
+| **Retrieval-Augmented Generation (RAG)** | - | - | - |
+| **Monitoreo y observabilidad** | - | - | - |
+| **Evaluación y optimización de sistemas LLM** | - | - | - |
+
 ### Data Engineering
 
 | Categoría | 🟡 En desarrollo | 🔵 Fundamentos | 🟢 Buen dominio |
@@ -40,6 +52,8 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
 | **Orquestación de workflows** | ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white) | ![Prefect](https://img.shields.io/badge/Prefect-024DFD?style=for-the-badge&logo=prefect&logoColor=white) | - |
 | **Big Data y procesamiento distribuido** | - | ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) | - |
 | **Streaming y mensajería** | ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white) | - | - |
+
+---
 
 Estas herramientas y tecnologías forman parte de los seis proyectos más recientes en los que he trabajado, que encontrarás fijados a continuación en mi perfil de GitHub. ¡Te invito a explorarlos! Y, si te interesa conocer más sobre mi trabajo o intercambiar ideas, puedes contactarme a través de cualquiera de las medios que encontrarás debajo de mi foto de perfil en esta misma plataforma.
 
