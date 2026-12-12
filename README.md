@@ -53,14 +53,45 @@ A continuación, encontrarás las principales tecnologías y herramientas con la
 | **Big Data y procesamiento distribuido** | - | ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) | - |
 | **Streaming y mensajería** | ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white) | - | - |
 
-### Transversal AI-Augmented Coding
+<!-- ### Transversal AI-Augmented Coding -->
 
-| Categoría | 🟡 En desarrollo | 🔵 Fundamentos | 🟢 Buen dominio |
-|:---|:---|:---|:---|
-| **Asistentes de programación** | - | - | - |
-| **IDE y editores con IA** | - | - | - |
-| **Agentes de desarrollo autónomo** | - | - | - |
-| **Generación y revisión de código** | - | - | - |
+<table>
+  <tr>
+    <th colspan="4">Transversal AI-Augmented Coding</th>
+  </tr>
+  <tr>
+    <th>Categoría</th>
+    <th>🟡 En desarrollo</th>
+    <th>🔵 Fundamentos</th>
+    <th>🟢 Buen dominio</th>
+  </tr>
+  <tr>
+    <td><strong>Asistentes de programación</strong></td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td><strong>IDE y editores con IA</strong></td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td><strong>Agentes de desarrollo autónomo</strong></td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td><strong>Generación y revisión de código</strong></td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+</table>
+
+<!-- ### Transversal AI-Augmented Coding -->
 
 ---
 
